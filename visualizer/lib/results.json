@@ -6029,6 +6029,483 @@
      }
     }
    }
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "provider": "Qwen",
+   "icon": "/logos/qwen.webp",
+   "openWeights": true,
+   "params": "35B total, 3B active",
+   "decision": null,
+   "source": {
+    "openrouter_id": "qwen/qwen4-35b-a3b",
+    "price_per_1m": {
+     "input": 0.06,
+     "output": 0.36,
+     "cached_input": 0.003
+    },
+    "decision_price_per_1m_input": null,
+    "params": "35B total, 3B active",
+    "decision_params": null,
+    "ran": "2026-12-04",
+    "judge": "gemini/gemini-3.1-flash-lite",
+    "repeats": 2
+   },
+   "operations": {
+    "retain": {
+     "passed": 81,
+     "total": 84,
+     "cost_usd": 0.0566,
+     "calls": 128,
+     "input_tokens": 433008,
+     "output_tokens": 105854,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "selectivity": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "completeness": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "attribution": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "temporal": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "language": {
+       "passed": 14,
+       "total": 14,
+       "failed": []
+      },
+      "fidelity": {
+       "passed": 8,
+       "total": 10,
+       "failed": [
+        "in-text-correction"
+       ]
+      },
+      "mission": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mode": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "entities": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entity_labels": {
+       "passed": 5,
+       "total": 6,
+       "failed": [
+        "labels-free-text-and-map"
+       ]
+      },
+      "inputs": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "no_invention": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      }
+     }
+    },
+    "consolidation": {
+     "passed": 41,
+     "total": 50,
+     "cost_usd": 0.2501,
+     "calls": 328,
+     "input_tokens": 2760667,
+     "output_tokens": 328395,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "merge": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 7,
+       "total": 8,
+       "failed": [
+        "cascade-to-group"
+       ]
+      },
+      "recency": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "recency-same-day-amendment-arrives-first"
+       ]
+      },
+      "counts": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entities": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "language": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mission": {
+       "passed": 7,
+       "total": 8,
+       "failed": [
+        "noise-beside-a-routine"
+       ]
+      },
+      "scale": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "repetition": {
+       "passed": 0,
+       "total": 6,
+       "failed": [
+        "coding-agent-sessions",
+        "assistant-daily-chats",
+        "repetitive-service-catalogue"
+       ]
+      }
+     }
+    },
+    "reflect": {
+     "passed": 31,
+     "total": 34,
+     "cost_usd": 0.1143,
+     "calls": 156,
+     "input_tokens": 1916013,
+     "output_tokens": 122746,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "sp-friday-deploy"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "source_authority": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "sp-approvals"
+       ]
+      },
+      "pages": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    },
+    "refresh_pages": {
+     "passed": 31,
+     "total": 40,
+     "cost_usd": 0.3501,
+     "calls": 389,
+     "input_tokens": 4972110,
+     "output_tokens": 510845,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 4,
+       "total": 8,
+       "failed": [
+        "du-launch-risk-0",
+        "du-incident-table-0"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "stability": {
+       "passed": 4,
+       "total": 6,
+       "failed": [
+        "du-rerecorded-history-0"
+       ]
+      },
+      "consistency": {
+       "passed": 1,
+       "total": 4,
+       "failed": [
+        "pump-maintenance-zh-0",
+        "pump-maintenance-en-0"
+       ]
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    }
+   }
+  },
+  {
+   "model": "qwen4-35b-a3b",
+   "provider": "Qwen",
+   "icon": "/logos/qwen.webp",
+   "openWeights": true,
+   "params": "35B total, 3B active",
+   "decision": {
+    "model": "hs-decide-1-flash",
+    "provider": "Hindsight",
+    "onLlmBoards": true,
+    "params": "0.8B"
+   },
+   "source": {
+    "openrouter_id": "qwen/qwen4-35b-a3b",
+    "price_per_1m": {
+     "input": 0.06,
+     "output": 0.36,
+     "cached_input": 0.003
+    },
+    "decision_price_per_1m_input": 0.02,
+    "params": "35B total, 3B active",
+    "decision_params": "0.8B",
+    "ran": "2026-12-04",
+    "judge": "gemini/gemini-3.1-flash-lite",
+    "repeats": 2
+   },
+   "operations": {
+    "consolidation": {
+     "passed": 46,
+     "total": 50,
+     "cost_usd": 0.2618,
+     "calls": 260,
+     "input_tokens": 2102220,
+     "output_tokens": 225902,
+     "decision_calls": 1246,
+     "decision_input_tokens": 3897976,
+     "decision_cost_usd": 0.078,
+     "categories": {
+      "merge": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 7,
+       "total": 8,
+       "failed": [
+        "cascade-to-group"
+       ]
+      },
+      "recency": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "recency-same-day-amendment-arrives-first"
+       ]
+      },
+      "counts": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entities": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "language": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mission": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "scale": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "repetition": {
+       "passed": 4,
+       "total": 6,
+       "failed": [
+        "assistant-daily-chats"
+       ]
+      }
+     }
+    },
+    "reflect": {
+     "passed": 31,
+     "total": 34,
+     "cost_usd": 0.0796,
+     "calls": 80,
+     "input_tokens": 299154,
+     "output_tokens": 71849,
+     "decision_calls": 510,
+     "decision_input_tokens": 2040142,
+     "decision_cost_usd": 0.0408,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "hq-count-billing"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "source_authority": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "sp-approvals"
+       ]
+      },
+      "pages": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    },
+    "refresh_pages": {
+     "passed": 33,
+     "total": 40,
+     "cost_usd": 0.377,
+     "calls": 178,
+     "input_tokens": 1240799,
+     "output_tokens": 456300,
+     "decision_calls": 3372,
+     "decision_input_tokens": 8080629,
+     "decision_cost_usd": 0.1616,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "du-incident-table-0"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "stability": {
+       "passed": 4,
+       "total": 6,
+       "failed": [
+        "du-rerecorded-history-0"
+       ]
+      },
+      "consistency": {
+       "passed": 1,
+       "total": 4,
+       "failed": [
+        "pump-maintenance-zh-0",
+        "pump-maintenance-en-0"
+       ]
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    }
+   }
   }
  ]
 }

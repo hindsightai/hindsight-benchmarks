@@ -198,6 +198,7 @@ SITE_MODELS = {
     "openai/gpt-5.6-terra": {"model": "gpt-5.6-terra", "provider": "OpenAI", "icon": "/openai.png"},
     "openai/gpt-5.6-luna": {"model": "gpt-5.6-luna", "provider": "OpenAI", "icon": "/openai.png"},
     "gemini-3.8-flash": {"model": "gemini-3.8-flash", "provider": "Google", "icon": "/gemini.png"},
+    "google/gemini-4-hydrogen": {"model": "gemini-4-hydrogen", "provider": "Google", "icon": "/gemini.png"},
     "anthropic/claude-haiku-5.5": {"model": "claude-haiku-5.5", "provider": "Anthropic", "icon": "/logos/anthropic.webp"},
     # claude-haiku-4.5 (Copilot) is off until its refresh-pages cases that hit the Copilot quota are rerun.
     "deepseek/deepseek-v4.1-flash": {"model": "deepseek-v4.1-flash", "provider": "DeepSeek", "icon": "/logos/deepseek.webp", "openWeights": True, "params": "552B total, 8B active on input, 16B on output"},

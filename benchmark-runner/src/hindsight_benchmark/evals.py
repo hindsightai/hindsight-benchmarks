@@ -212,6 +212,7 @@ SITE_MODELS = {
     # "reasoning" is the effort the run used: no effort is sent, so it is the default OpenRouter lists for the model.
     "deepseek/deepseek-v4.1-flash-1214": {"model": "deepseek-v4.1-flash-1214", "provider": "DeepSeek", "icon": "/logos/deepseek.webp", "openWeights": True, "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output", "reasoning": "high (default)"},
     "meta/muse-glimmer-1.5": {"model": "muse-glimmer-1.5", "provider": "Meta", "icon": "/logos/meta.webp", "openWeights": True, "params": "29.6B", "reasoning": "medium (default)"},
+    "mistralai/mistral-5-nano": {"model": "mistral-5-nano", "provider": "Mistral", "icon": "/logos/mistral.webp", "openWeights": True, "params": "95.2B total, 6.7B active", "reasoning": "high (default)"},
 }
 # Decision models the site shows. "onLlmBoards" shows the run as a row on the LLM boards.
 SITE_DECISION_MODELS: dict[str, dict] = {

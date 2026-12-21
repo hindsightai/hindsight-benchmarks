@@ -6978,6 +6978,485 @@
      }
     }
    }
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "provider": "DeepSeek",
+   "icon": "/logos/deepseek.webp",
+   "openWeights": true,
+   "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output",
+   "reasoning": "high (default)",
+   "decision": null,
+   "source": {
+    "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+    "price_per_1m": {
+     "input": 0.034,
+     "output": 0.6,
+     "cached_input": 0.0165
+    },
+    "decision_price_per_1m_input": null,
+    "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output",
+    "decision_params": null,
+    "ran": "2026-12-21",
+    "judge": "gemini/gemini-3.1-flash-lite",
+    "repeats": 2
+   },
+   "operations": {
+    "retain": {
+     "passed": 83,
+     "total": 84,
+     "cost_usd": 0.0665,
+     "calls": 128,
+     "input_tokens": 407100,
+     "output_tokens": 97335,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "selectivity": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "completeness": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "attribution": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "temporal": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "language": {
+       "passed": 14,
+       "total": 14,
+       "failed": []
+      },
+      "fidelity": {
+       "passed": 9,
+       "total": 10,
+       "failed": [
+        "in-text-correction"
+       ]
+      },
+      "mission": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mode": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "entities": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entity_labels": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "inputs": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "no_invention": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      }
+     }
+    },
+    "consolidation": {
+     "passed": 40,
+     "total": 50,
+     "cost_usd": 0.2418,
+     "calls": 328,
+     "input_tokens": 2558739,
+     "output_tokens": 293650,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "merge": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "cascade-to-group"
+       ]
+      },
+      "recency": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "recency-same-day-amendment-arrives-first"
+       ]
+      },
+      "counts": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entities": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "distinct-entities-stay-apart"
+       ]
+      },
+      "language": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mission": {
+       "passed": 7,
+       "total": 8,
+       "failed": [
+        "noise-beside-a-routine"
+       ]
+      },
+      "scale": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "repetition": {
+       "passed": 1,
+       "total": 6,
+       "failed": [
+        "coding-agent-sessions",
+        "assistant-daily-chats",
+        "repetitive-service-catalogue"
+       ]
+      }
+     }
+    },
+    "reflect": {
+     "passed": 32,
+     "total": 34,
+     "cost_usd": 0.0642,
+     "calls": 147,
+     "input_tokens": 1437144,
+     "output_tokens": 42811,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "source_authority": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "sp-approvals"
+       ]
+      },
+      "pages": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    },
+    "refresh_pages": {
+     "passed": 32,
+     "total": 40,
+     "cost_usd": 0.2752,
+     "calls": 386,
+     "input_tokens": 3898838,
+     "output_tokens": 298765,
+     "decision_calls": 0,
+     "decision_input_tokens": 0,
+     "decision_cost_usd": 0.0,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "du-incident-table-0"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "stability": {
+       "passed": 4,
+       "total": 6,
+       "failed": [
+        "du-rerecorded-history-0"
+       ]
+      },
+      "consistency": {
+       "passed": 0,
+       "total": 4,
+       "failed": [
+        "pump-maintenance-en-0",
+        "pump-maintenance-zh-0"
+       ]
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    }
+   }
+  },
+  {
+   "model": "deepseek-v4.1-flash-1214",
+   "provider": "DeepSeek",
+   "icon": "/logos/deepseek.webp",
+   "openWeights": true,
+   "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output",
+   "reasoning": "high (default)",
+   "decision": {
+    "model": "hs-decide-1-flash",
+    "provider": "Hindsight",
+    "onLlmBoards": true,
+    "params": "0.8B"
+   },
+   "source": {
+    "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+    "price_per_1m": {
+     "input": 0.034,
+     "output": 0.6,
+     "cached_input": 0.0165
+    },
+    "decision_price_per_1m_input": 0.02,
+    "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output",
+    "decision_params": "0.8B",
+    "ran": "2026-12-21",
+    "judge": "gemini/gemini-3.1-flash-lite",
+    "repeats": 2
+   },
+   "operations": {
+    "consolidation": {
+     "passed": 41,
+     "total": 50,
+     "cost_usd": 0.2514,
+     "calls": 258,
+     "input_tokens": 1938366,
+     "output_tokens": 208012,
+     "decision_calls": 1246,
+     "decision_input_tokens": 3900893,
+     "decision_cost_usd": 0.078,
+     "categories": {
+      "merge": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 5,
+       "total": 8,
+       "failed": [
+        "cascade-to-group",
+        "employer-supersedes"
+       ]
+      },
+      "recency": {
+       "passed": 3,
+       "total": 4,
+       "failed": [
+        "recency-same-day-amendment-arrives-first"
+       ]
+      },
+      "counts": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "entities": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "language": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "mission": {
+       "passed": 7,
+       "total": 8,
+       "failed": [
+        "noise-beside-a-routine"
+       ]
+      },
+      "scale": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "repetition": {
+       "passed": 2,
+       "total": 6,
+       "failed": [
+        "assistant-daily-chats",
+        "coding-agent-sessions",
+        "repetitive-service-catalogue"
+       ]
+      }
+     }
+    },
+    "reflect": {
+     "passed": 32,
+     "total": 34,
+     "cost_usd": 0.0592,
+     "calls": 78,
+     "input_tokens": 256630,
+     "output_tokens": 29937,
+     "decision_calls": 496,
+     "decision_input_tokens": 1714734,
+     "decision_cost_usd": 0.0343,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "source_authority": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "sp-approvals"
+       ]
+      },
+      "pages": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    },
+    "refresh_pages": {
+     "passed": 33,
+     "total": 40,
+     "cost_usd": 0.253,
+     "calls": 164,
+     "input_tokens": 910724,
+     "output_tokens": 223591,
+     "decision_calls": 3375,
+     "decision_input_tokens": 4856341,
+     "decision_cost_usd": 0.0971,
+     "categories": {
+      "precision": {
+       "passed": 6,
+       "total": 6,
+       "failed": []
+      },
+      "update": {
+       "passed": 8,
+       "total": 8,
+       "failed": []
+      },
+      "aggregation": {
+       "passed": 6,
+       "total": 8,
+       "failed": [
+        "du-incident-table-0"
+       ]
+      },
+      "no_overreach": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      },
+      "stability": {
+       "passed": 4,
+       "total": 6,
+       "failed": [
+        "du-rerecorded-history-0"
+       ]
+      },
+      "consistency": {
+       "passed": 1,
+       "total": 4,
+       "failed": [
+        "pump-maintenance-zh-0",
+        "pump-maintenance-en-0"
+       ]
+      },
+      "orchestration": {
+       "passed": 4,
+       "total": 4,
+       "failed": []
+      }
+     }
+    }
+   }
   }
  ]
 }

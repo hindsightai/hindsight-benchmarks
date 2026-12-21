@@ -209,6 +209,8 @@ SITE_MODELS = {
     "qwen/qwen3.8-27b": {"model": "qwen3.8-27b", "provider": "Qwen", "icon": "/logos/qwen.webp", "openWeights": True, "params": "27B"},
     "qwen/qwen3.6-35b-a3b": {"model": "qwen3.6-35b-a3b", "provider": "Qwen", "icon": "/logos/qwen.webp", "openWeights": True, "params": "35B total, 3B active"},
     "qwen/qwen4-35b-a3b": {"model": "qwen4-35b-a3b", "provider": "Qwen", "icon": "/logos/qwen.webp", "openWeights": True, "params": "35B total, 3B active"},
+    # "reasoning" is the effort the run used: no effort is sent, so it is the default OpenRouter lists for the model.
+    "deepseek/deepseek-v4.1-flash-1214": {"model": "deepseek-v4.1-flash-1214", "provider": "DeepSeek", "icon": "/logos/deepseek.webp", "openWeights": True, "params": "763B total (552B backbone, 196B Engram memory), 8B active on input, 16B on output", "reasoning": "high (default)"},
 }
 # Decision models the site shows. "onLlmBoards" shows the run as a row on the LLM boards.
 SITE_DECISION_MODELS: dict[str, dict] = {

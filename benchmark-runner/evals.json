@@ -83,6 +83,9 @@
     },
     "openai/gpt-5.6-terra": {
       "LLM_EXTRA_BODY": "{\"provider\": {\"require_parameters\": false}}"
+    },
+    "mistralai/mistral-5-nano": {
+      "LLM_EXTRA_BODY": "{\"provider\": {\"require_parameters\": false}}"
     }
   }
 }
